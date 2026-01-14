@@ -1,0 +1,8 @@
+<h1>Корзина</h1>
+<ul>
+    {% for product in products %}
+        <li>{{ product.name }} - {{ product.quantity }} шт. - {{ product.total_price }} тг.</li>
+    {% endfor %}
+</ul>
+<h3>Итого: {{ total }} тг.</h3>
+<a href="{% url 'product_list' %}">Продолжить покупки</a>

@@ -1,0 +1,10 @@
+<h1>Список товаров</h1>
+<ul>
+    {% for product in products %}
+        <li>
+            {{ product.name }} - {{ product.price }} тг.
+            <a href="{% url 'add_to_cart' product.id %}">Добавить в корзину</a>
+        </li>
+    {% endfor %}
+</ul>
+<a href="{% url 'view_cart' %}">Перейти в корзину</a>
